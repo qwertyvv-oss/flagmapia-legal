@@ -48,7 +48,7 @@ Google may process data outside your country, including in the United States. Da
 
 ## Your rights
 
-Under laws such as the GDPR and Turkey's KVKK you may ask to access, correct or delete your personal data, or object to its processing. Email havatronikapp@gmail.com. For purchase data, include your Google Play order number so we can find the record. You may also complain to your data protection authority.
+Under laws such as the GDPR and Turkey's KVKK you may ask to access, correct or delete your personal data, or object to its processing. Email havatronikapp@gmail.com. For purchase data, include your Google Play order number so we can find the record. Step-by-step deletion instructions: https://qwertyvv-oss.github.io/flagmapia-legal/delete-data You may also complain to your data protection authority.
 
 ## Children
 
